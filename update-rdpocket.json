@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  12,
-    "latestVersionName":  "1.3.9",
+    "latestVersionCode":  13,
+    "latestVersionName":  "1.3.10",
     "downloadUrl":  "https://gh-proxy.com/https://github.com/xl-g-arch/app-releases/releases/download/RDPocket/RDPocket-setup.apk",
-    "updateNotes":  "1.3.9 版本更新：\n· 优化升级检测，网络不稳定时也能及时收到新版本提醒\n· 提升应用稳定性，改善使用体验",
+    "updateNotes":  "1.3.10 版本更新：\n· 修复横竖屏切换后画面变窄的问题\n· 悬浮球新增「一键找回」，隐藏后也能快速唤出\n· 修复部分情况下升级提示不弹出的问题",
     "notices":  [
 
                 ]
