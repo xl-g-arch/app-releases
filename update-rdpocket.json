@@ -1,0 +1,9 @@
+{
+    "latestVersionCode":  12,
+    "latestVersionName":  "1.3.9",
+    "downloadUrl":  "https://gh-proxy.com/https://github.com/xl-g-arch/app-releases/releases/download/RDPocket/RDPocket-setup.apk",
+    "updateNotes":  "1.3.9 版本更新：\n· 新增升级兜底通道：跳板机不可达时自动走 GitHub 公共通道检查更新\n\n1.3.8：升级下载支持断点续传，加速代理失败自动回落直连\n1.3.7：修复手机端双击无法打开文件/文件夹",
+    "notices":  [
+
+                ]
+}
