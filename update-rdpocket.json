@@ -1,7 +1,9 @@
 {
-  "latestVersionCode": 15,
-  "latestVersionName": "1.3.11",
-  "downloadUrl": "https://gh-proxy.com/https://github.com/xl-g-arch/app-releases/releases/download/RDPocket/RDPocket-setup.apk",
-  "updateNotes": "1.3.11 版本更新：\n· 新增「更多 → 反馈问题」入口，可随时提交问题和截图\n· 反馈支持填写微信/QQ/邮箱/手机号（选填）\n· 修复升级/公告弹窗偶发不弹出的问题\n· 优化消息中心与检查更新体验",
-  "notices": []
+    "updateNotes":  "1.3.12 版本更新：\n· 回到首页时悬浮球自动弹回，无需再手动找回\n· 首页「更多」菜单新增「唤回悬浮球」入口\n· 优化悬浮球贴边收起后的恢复体验",
+    "latestVersionCode":  16,
+    "downloadUrl":  "https://gh-proxy.com/https://github.com/xl-g-arch/app-releases/releases/download/RDPocket/RDPocket-setup.apk",
+    "notices":  [
+
+                ],
+    "latestVersionName":  "1.3.12"
 }
