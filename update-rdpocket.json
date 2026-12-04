@@ -1,9 +1,9 @@
 {
-    "updateNotes":  "1.3.13 版本更新：\n· 修复横屏连接远程桌面后画面不停闪烁的问题\n· 优化服务器不支持动态分辨率时的兜底处理",
-    "latestVersionCode":  17,
+    "updateNotes":  "1.3.15 版本更新：\n· 修复双击桌面图标、文件或文件夹不打开、变成重命名的问题\n· 双击改为客户端合成，手指节奏稍慢或轻微抖动也能稳定打开",
+    "latestVersionCode":  18,
     "downloadUrl":  "https://gh-proxy.com/https://github.com/xl-g-arch/app-releases/releases/download/RDPocket/RDPocket-setup.apk",
     "notices":  [
 
                 ],
-    "latestVersionName":  "1.3.13"
+    "latestVersionName":  "1.3.15"
 }
